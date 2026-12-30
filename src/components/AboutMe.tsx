@@ -17,23 +17,17 @@ const AboutMe = () => {
         </div>
 
         <p className="about-me-text">
-          Hello there! I'm a frontend-focused software engineer building production web
-          applications. I currently work with Angular and TypeScript, with additional
-          experience in React, Python, Ruby on Rails, and Sass.
+          Hello there! I'm a Frontend Robotics Engineer at Intrinsic, an AI robotics
+          group within Google developing software that makes industrial robots easier to
+          program and deploy. My work focuses on building intuitive user interfaces for
+          robotics applications using Angular and TypeScript.
           <br /> <br />
-          At TARTLE, I worked as a Software Engineer contributing to both customer-facing
-          and internal features of a web application used by millions of users worldwide.
-          I built React/TypeScript frontends, wrote Ruby on Rails backend functionality,
-          and translated designs into polished and responsive UIs. On some projects, I
-          designed UIs in Figma and implemented the features from design through
-          production.
+          Previously, I worked as a Software Engineer at TARTLE, building customer-facing
+          and internal web applications with React, TypeScript, and Ruby on Rails. My work
+          ranged from translating designs into responsive interfaces to developing backend
+          features and email automation systems.
           <br /> <br />
-          In addition, I owned the implementation and maintenance of marketing,
-          transactional, and internal email systems, using SendGrid and custom-built email
-          solutions to support product and business needs.
-          <br /> <br />
-          I'm also an AWS Certified Cloud Practitioner with hands-on exposure to AWS
-          through an internal, mentored project.
+          I'm also an AWS Certified Cloud Practitioner.
         </p>
 
         <a
