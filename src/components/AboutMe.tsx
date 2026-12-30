@@ -28,11 +28,6 @@ const AboutMe = () => {
           functionality. I also owned the implementation and maintenance of marketing,
           transactional, and internal email systems using SendGrid and custom-built
           solutions.
-          <br /> <br />
-          Beyond frontend development, I've been expanding my understanding of cloud
-          computing and how web applications integrate with cloud services in production.
-          I'm an AWS Certified Cloud Practitioner and have gained hands-on experience
-          with AWS through an internal, mentored project.
         </p>
 
         <a
