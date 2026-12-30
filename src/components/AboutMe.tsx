@@ -19,8 +19,8 @@ const AboutMe = () => {
         <p className="about-me-text">
           Hello there! I'm a Frontend Robotics Engineer at Intrinsic, an AI robotics
           group within Google developing software that makes industrial robots easier to
-          program and deploy. My work focuses on building intuitive user interfaces for
-          robotics applications using Angular and TypeScript.
+          program and deploy. My work focuses on developing intuitive human-machine
+          interfaces (HMIs) for robotics applications.
           <br /> <br />
           Previously, I worked as a Software Engineer at TARTLE, building customer-facing
           and internal features with React, TypeScript, and Ruby on Rails. My work ranged
