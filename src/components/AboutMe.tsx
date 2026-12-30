@@ -23,11 +23,16 @@ const AboutMe = () => {
           robotics applications using Angular and TypeScript.
           <br /> <br />
           Previously, I worked as a Software Engineer at TARTLE, building customer-facing
-          and internal web applications with React, TypeScript, and Ruby on Rails. My work
-          ranged from translating designs into responsive interfaces to developing backend
-          features and email automation systems.
+          and internal features with React, TypeScript, and Ruby on Rails. My work ranged
+          from translating designs into responsive interfaces to developing backend
+          functionality. I also owned the implementation and maintenance of marketing,
+          transactional, and internal email systems using SendGrid and custom-built
+          solutions.
           <br /> <br />
-          I'm also an AWS Certified Cloud Practitioner.
+          Beyond frontend development, I've been expanding my understanding of cloud
+          computing and how web applications integrate with cloud services in production.
+          I'm an AWS Certified Cloud Practitioner and have gained hands-on experience
+          with AWS through an internal, mentored project.
         </p>
 
         <a
