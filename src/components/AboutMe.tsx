@@ -17,9 +17,9 @@ const AboutMe = () => {
         </div>
 
         <p className="about-me-text">
-          Hello there! I'm a software engineer with professional experience building and
-          maintaining production web applications using React, TypeScript, Ruby on Rails,
-          and Sass.
+          Hello there! I'm a frontend-focused software engineer building production web
+          applications. I currently work with Angular and TypeScript, with additional
+          experience in React, Python, Ruby on Rails, and Sass.
           <br /> <br />
           At TARTLE, I worked as a Software Engineer contributing to both customer-facing
           and internal features of a web application used by millions of users worldwide.
@@ -32,14 +32,8 @@ const AboutMe = () => {
           transactional, and internal email systems, using SendGrid and custom-built email
           solutions to support product and business needs.
           <br /> <br />
-          I have limited but hands-on exposure to AWS through an internal, mentored
-          project. Recently, I've been expanding my skill set into cloud fundamentals with
-          AWS, focusing on how frontend applications integrate with cloud services in
-          production environments.
-          <br /> <br />
-          I'm currently seeking Frontend Engineer or Software Engineer roles where I can
-          take on new challenges, contribute meaningfully to products, and continue
-          growing as an engineer.
+          I'm also an AWS Certified Cloud Practitioner with hands-on exposure to AWS
+          through an internal, mentored project.
         </p>
 
         <a
